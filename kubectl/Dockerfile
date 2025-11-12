@@ -1,6 +1,6 @@
 FROM alpine
 
-RUN apk add --update --no-cache curl jq
+RUN apk add --no-cache curl jq gettext-envsubst
 
 # Install kubectl
 RUN ARCH=$(uname -m) && \
